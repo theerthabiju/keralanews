@@ -1,0 +1,1055 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!-- BREAKING BAR -->
+<div class="breaking-bar">
+  <strong>🔴 Breaking</strong>
+  <span>Supreme Court delivers landmark verdict on electoral bonds · Kerala CM announces ₹5000cr investment package · IPL 2026 Final: MI vs CSK tonight at 7pm</span>
+</div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-left">
+    <span class="topbar-date">Thursday, June 25, 2026</span>
+    <a href="#">E-Paper</a>
+    <a href="#">Radio</a>
+    <a href="#">TV Live</a>
+  </div>
+  <div>
+    <button class="btn-icon" onclick="toggleDark()" title="Toggle dark mode" style="background:transparent;border:none;color:#aaa;cursor:pointer;font-size:14px">☾</button>
+    <a href="#" style="color:#ccc;font-size:11px;margin-left:10px">Login</a>
+    <a href="#" onclick="showAdmin()" style="color:var(--red);font-size:11px;margin-left:10px;font-weight:700">Admin ↗</a>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-label"><i class="ti ti-flame" aria-hidden="true"></i> Hot</div>
+  <div class="ticker-wrap">
+    <div class="ticker-text">
+      <span>🔴 India vs Australia Test Series 2026: Kohli hits century in Nagpur · </span>
+      <span>💰 Sensex crosses 90,000 mark for first time · </span>
+      <span>🌧 IMD issues orange alert for Kerala districts · </span>
+      <span>🚀 ISRO Gaganyaan mission launch rescheduled to August · </span>
+      <span>🏥 New AIIMS hospital inaugurated in Kozhikode · </span>
+      <span>⚡ Power tariff hike likely from July 1 in Kerala · </span>
+      <span>🎬 Mollywood box office: 'Avakasam' crosses ₹100cr milestone · </span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<div class="site-header">
+  <div class="header-inner">
+    <div class="site-logo">
+      <div>
+        <div class="logo-main">Kerala Vartha</div>
+        <div class="logo-sub">Your Trusted News Source</div>
+      </div>
+    </div>
+    <div class="search-box" style="flex:1;max-width:320px">
+      <i class="ti ti-search" aria-hidden="true"></i>
+      <span>Search news, topics, authors…</span>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-outline" style="font-size:12px"><i class="ti ti-bell" aria-hidden="true"></i> Subscribe</button>
+      <button class="btn btn-red" style="font-size:12px"><i class="ti ti-device-mobile" aria-hidden="true"></i> App</button>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN NAV -->
+<nav class="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <div class="nav-item"><button class="nav-link active" onclick="showPage('home')"><i class="ti ti-home" aria-hidden="true"></i> Home</button></div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="showPage('kerala')">Kerala <i class="ti ti-chevron-down" style="font-size:11px" aria-hidden="true"></i></button>
+      <div class="nav-dropdown">
+        <a href="#">Kozhikode</a><a href="#">Thrissur</a><a href="#">Kochi</a><a href="#">Trivandrum</a><a href="#">Malappuram</a><a href="#">Kannur</a>
+      </div>
+    </div>
+    <div class="nav-item"><button class="nav-link" onclick="showPage('national')">National</button></div>
+    <div class="nav-item"><button class="nav-link" onclick="showPage('world')">World</button></div>
+    <div class="nav-item">
+      <button class="nav-link">Politics <i class="ti ti-chevron-down" style="font-size:11px" aria-hidden="true"></i></button>
+      <div class="nav-dropdown"><a href="#">Assembly</a><a href="#">Parliament</a><a href="#">Elections</a><a href="#">Party News</a></div>
+    </div>
+    <div class="nav-item"><button class="nav-link" onclick="showPage('sports')"><i class="ti ti-ball-football" aria-hidden="true"></i> Sports</button></div>
+    <div class="nav-item"><button class="nav-link">Business</button></div>
+    <div class="nav-item"><button class="nav-link">Technology</button></div>
+    <div class="nav-item"><button class="nav-link">Entertainment</button></div>
+    <div class="nav-item"><button class="nav-link">Health</button></div>
+    <div class="nav-item"><button class="nav-link" onclick="showPage('video')"><i class="ti ti-video" aria-hidden="true"></i> Video</button></div>
+    <div class="nav-item"><button class="nav-link">Opinion</button></div>
+  </div>
+</nav>
+
+<!-- AD BANNER -->
+<div style="max-width:1200px;margin:10px auto;padding:0 16px">
+  <div class="ad-slot"><i class="ti ti-ad-2" aria-hidden="true"></i> Advertisement — 728×90 Leaderboard</div>
+</div>
+
+<!-- ========== HOME PAGE ========== -->
+<div id="page-home" class="main-wrap">
+  <!-- HERO SLIDER -->
+  <div class="hero">
+    <div class="hero-slide active" style="background:linear-gradient(135deg,#1a1a2e,#16213e)">
+      <div class="hero-img" style="background:linear-gradient(135deg,#16213e 0%,#c0392b 100%);opacity:.4"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <span class="hero-cat">Kerala</span>
+        <div class="hero-title">Chief Minister announces ₹5,000 crore infrastructure boost for North Kerala development corridor</div>
+        <div class="hero-meta">
+          <span><i class="ti ti-user" aria-hidden="true"></i> Arun Menon</span>
+          <span><i class="ti ti-clock" aria-hidden="true"></i> 2 hours ago</span>
+          <span><i class="ti ti-eye" aria-hidden="true"></i> 48.2K views</span>
+          <span class="live-badge"><span class="live-dot"></span>Live</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background:linear-gradient(135deg,#0f3460,#1a1a2e)">
+      <div class="hero-img" style="background:linear-gradient(135deg,#0f3460 0%,#0ea5e9 100%);opacity:.4"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <span class="hero-cat">Technology</span>
+        <div class="hero-title">ISRO announces historic partnership with SpaceX for joint lunar exploration mission in 2027</div>
+        <div class="hero-meta">
+          <span><i class="ti ti-user" aria-hidden="true"></i> Priya Sharma</span>
+          <span><i class="ti ti-clock" aria-hidden="true"></i> 4 hours ago</span>
+          <span><i class="ti ti-eye" aria-hidden="true"></i> 92.1K views</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background:linear-gradient(135deg,#1a2e0f,#16213e)">
+      <div class="hero-img" style="background:linear-gradient(135deg,#1a2e0f 0%,#059669 100%);opacity:.4"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <span class="hero-cat">Sports</span>
+        <div class="hero-title">IPL 2026 Grand Final tonight: Mumbai Indians take on Chennai Super Kings in blockbuster clash</div>
+        <div class="hero-meta">
+          <span><i class="ti ti-user" aria-hidden="true"></i> Sports Desk</span>
+          <span><i class="ti ti-clock" aria-hidden="true"></i> 1 hour ago</span>
+          <span><i class="ti ti-eye" aria-hidden="true"></i> 1.2M views</span>
+          <span class="live-badge"><span class="live-dot"></span>Live</span>
+        </div>
+      </div>
+    </div>
+    <button class="hero-prev" onclick="moveSlide(-1)" aria-label="Previous slide">‹</button>
+    <button class="hero-next" onclick="moveSlide(1)" aria-label="Next slide">›</button>
+    <div class="hero-dots">
+      <button class="hero-dot active" onclick="goSlide(0)" aria-label="Slide 1"></button>
+      <button class="hero-dot" onclick="goSlide(1)" aria-label="Slide 2"></button>
+      <button class="hero-dot" onclick="goSlide(2)" aria-label="Slide 3"></button>
+    </div>
+  </div>
+
+  <div class="content-grid">
+    <div>
+      <!-- LATEST NEWS -->
+      <div class="sec-head">
+        <div class="sec-title"><i class="ti ti-news" aria-hidden="true"></i> Latest News</div>
+        <a href="#" class="sec-more">All News <i class="ti ti-arrow-right" style="font-size:11px" aria-hidden="true"></i></a>
+      </div>
+      <div class="news-grid mb-4">
+        <div class="news-card" onclick="showDetail('Kerala HC orders CBI inquiry into multi-crore land scam involving politicians','Kerala','Rajesh Kumar')">
+          <div class="card-img-placeholder"><i class="ti ti-building-skyscraper" aria-hidden="true"></i></div>
+          <div class="card-body">
+            <div class="card-cat">Kerala</div>
+            <div class="card-title">HC orders CBI inquiry into multi-crore land scam involving politicians</div>
+            <div class="card-excerpt">The Kerala High Court directed CBI to probe the alleged land encroachment case worth over ₹400 crore.</div>
+            <div class="card-meta">
+              <span><i class="ti ti-clock" aria-hidden="true"></i> 30 min ago</span>
+              <span><i class="ti ti-eye" aria-hidden="true"></i> 12.4K</span>
+              <span><i class="ti ti-heart" aria-hidden="true"></i> 843</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card" onclick="showDetail('India GDP grows at record 8.7% in Q1 2026 — fastest in 12 years','Business','Priya Nair')">
+          <div class="card-img-placeholder"><i class="ti ti-chart-line" aria-hidden="true"></i></div>
+          <div class="card-body">
+            <div class="card-cat">Business</div>
+            <div class="card-title">India GDP grows at record 8.7% in Q1 2026 — fastest in 12 years</div>
+            <div class="card-excerpt">IMF revises India's growth forecast upward citing strong services and manufacturing sectors.</div>
+            <div class="card-meta">
+              <span><i class="ti ti-clock" aria-hidden="true"></i> 1h ago</span>
+              <span><i class="ti ti-eye" aria-hidden="true"></i> 28.7K</span>
+              <span><i class="ti ti-heart" aria-hidden="true"></i> 2.1K</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card" onclick="showDetail('New AI tool developed in Technopark Trivandrum assists doctors in early cancer detection','Technology','Deepak Pillai')">
+          <div class="card-img-placeholder"><i class="ti ti-brain" aria-hidden="true"></i></div>
+          <div class="card-body">
+            <div class="card-cat">Technology</div>
+            <div class="card-title">Technopark startup's AI tool helps detect cancer 3 years earlier</div>
+            <div class="card-excerpt">A Trivandrum-based startup's AI diagnostic tool shows 94% accuracy in identifying cancer markers.</div>
+            <div class="card-meta">
+              <span><i class="ti ti-clock" aria-hidden="true"></i> 2h ago</span>
+              <span><i class="ti ti-eye" aria-hidden="true"></i> 19.3K</span>
+              <span><i class="ti ti-heart" aria-hidden="true"></i> 1.5K</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FEATURED NEWS -->
+      <div class="sec-head">
+        <div class="sec-title"><i class="ti ti-star" aria-hidden="true"></i> Featured</div>
+        <a href="#" class="sec-more">More <i class="ti ti-arrow-right" style="font-size:11px" aria-hidden="true"></i></a>
+      </div>
+      <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:14px;margin-bottom:24px">
+        <div class="news-card" style="display:flex;flex-direction:column" onclick="showDetail('Kerala Education Department launches AI-powered learning platform for government school students','Education','Meena Raj')">
+          <div class="card-img-placeholder" style="height:220px;font-size:48px"><i class="ti ti-school" aria-hidden="true"></i></div>
+          <div class="card-body" style="flex:1">
+            <div class="card-cat">Education</div>
+            <div class="card-title" style="font-size:17px">Kerala launches AI-powered learning platform for 4.2 lakh govt school students</div>
+            <div class="card-excerpt">The state education dept partners with IIT Palakkad to deploy personalised curriculum technology.</div>
+            <div class="card-meta">
+              <span><i class="ti ti-clock" aria-hidden="true"></i> 3h ago</span>
+              <span><i class="ti ti-eye" aria-hidden="true"></i> 44.6K</span>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div class="news-list-item" onclick="showDetail('Virat Kohli hits 52nd Test century in Nagpur against Australia','Sports','Sports Desk')">
+            <div class="list-img"><i class="ti ti-ball-cricket" aria-hidden="true"></i></div>
+            <div class="list-content">
+              <div class="card-cat" style="font-size:10px">Sports</div>
+              <div class="card-title">Kohli hits 52nd Test century, breaks Sachin record</div>
+              <div class="card-meta"><span><i class="ti ti-clock" aria-hidden="true"></i> 20 min</span><span><i class="ti ti-eye" aria-hidden="true"></i> 580K</span></div>
+            </div>
+          </div>
+          <div class="news-list-item" onclick="showDetail('IMD issues red alert for Kozhikode, Malappuram districts as monsoon intensifies','Weather','Desk Reporter')">
+            <div class="list-img"><i class="ti ti-cloud-rain" aria-hidden="true"></i></div>
+            <div class="list-content">
+              <div class="card-cat" style="font-size:10px">Kerala</div>
+              <div class="card-title">IMD red alert for Kozhikode, Malappuram as monsoon peaks</div>
+              <div class="card-meta"><span><i class="ti ti-clock" aria-hidden="true"></i> 45 min</span></div>
+            </div>
+          </div>
+          <div class="news-list-item" onclick="showDetail('New expressway connecting Kozhikode to Bangalore approved by National Highway Authority','Infrastructure','Arun Menon')">
+            <div class="list-img"><i class="ti ti-road" aria-hidden="true"></i></div>
+            <div class="list-content">
+              <div class="card-cat" style="font-size:10px">Infrastructure</div>
+              <div class="card-title">Kozhikode–Bangalore Expressway gets final NHAI approval</div>
+              <div class="card-meta"><span><i class="ti ti-clock" aria-hidden="true"></i> 1h 20 min</span></div>
+            </div>
+          </div>
+          <div class="news-list-item" onclick="showDetail('Mollywood Blockbuster Avakasam crosses 100 crore at box office in record time','Entertainment','Film Desk')">
+            <div class="list-img"><i class="ti ti-movie" aria-hidden="true"></i></div>
+            <div class="list-content">
+              <div class="card-cat" style="font-size:10px">Entertainment</div>
+              <div class="card-title">'Avakasam' becomes 5th Malayalam film to cross ₹100 crore</div>
+              <div class="card-meta"><span><i class="ti ti-clock" aria-hidden="true"></i> 2h</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORY TABS -->
+      <div class="sec-head">
+        <div class="sec-title"><i class="ti ti-layout-grid" aria-hidden="true"></i> Browse by Category</div>
+      </div>
+      <div class="cat-tabs mb-4">
+        <button class="cat-tab active" onclick="filterCat(this)">All</button>
+        <button class="cat-tab" onclick="filterCat(this)">Politics</button>
+        <button class="cat-tab" onclick="filterCat(this)">Crime</button>
+        <button class="cat-tab" onclick="filterCat(this)">Health</button>
+        <button class="cat-tab" onclick="filterCat(this)">Science</button>
+        <button class="cat-tab" onclick="filterCat(this)">Environment</button>
+        <button class="cat-tab" onclick="filterCat(this)">Automobile</button>
+        <button class="cat-tab" onclick="filterCat(this)">Travel</button>
+        <button class="cat-tab" onclick="filterCat(this)">Lifestyle</button>
+      </div>
+      <div class="news-grid news-grid-2 mb-4">
+        <div class="news-card" onclick="showDetail('Rajnath Singh unveils new National Defence Policy focusing on border security and AI defence tech','Politics','Delhi Bureau')">
+          <div class="card-img-placeholder"><i class="ti ti-building-government" aria-hidden="true"></i></div>
+          <div class="card-body">
+            <div class="card-cat">Politics</div>
+            <div class="card-title">Rajnath unveils National Defence Policy 2026 with AI focus</div>
+            <div class="card-excerpt">Defence Minister announces ₹2 lakh crore allocation for modernising armed forces over 5 years.</div>
+            <div class="card-meta"><span><i class="ti ti-eye" aria-hidden="true"></i> 31.2K</span><span><i class="ti ti-message" aria-hidden="true"></i> 124</span></div>
+          </div>
+        </div>
+        <div class="news-card" onclick="showDetail('Kerala Police solves 3-year-old gold smuggling ring with 12 arrests across state','Crime','Crime Reporter')">
+          <div class="card-img-placeholder"><i class="ti ti-shield-check" aria-hidden="true"></i></div>
+          <div class="card-body">
+            <div class="card-cat">Crime</div>
+            <div class="card-title">Kerala Police busts gold smuggling ring with ₹80cr seizure</div>
+            <div class="card-excerpt">Twelve arrested as police unravel a network that operated through international airports.</div>
+            <div class="card-meta"><span><i class="ti ti-eye" aria-hidden="true"></i> 54.8K</span><span><i class="ti ti-message" aria-hidden="true"></i> 287</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIDEO SECTION -->
+      <div class="sec-head">
+        <div class="sec-title"><i class="ti ti-video" aria-hidden="true"></i> Video News</div>
+        <a href="#" class="sec-more">All Videos <i class="ti ti-arrow-right" style="font-size:11px" aria-hidden="true"></i></a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px">
+        <div class="video-card">
+          <div class="video-thumb"><i class="ti ti-video" aria-hidden="true"></i><div class="play-btn"><i class="ti ti-player-play" aria-hidden="true"></i></div></div>
+          <div class="video-card-body">
+            <div class="video-card-title">CM Press Conference — Infrastructure Projects</div>
+            <div class="video-card-meta"><i class="ti ti-clock" aria-hidden="true"></i> 12:34 · 2h ago · 18K views</div>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb"><i class="ti ti-video" aria-hidden="true"></i><div class="play-btn"><i class="ti ti-player-play" aria-hidden="true"></i></div></div>
+          <div class="video-card-body">
+            <div class="video-card-title">IPL 2026 Preview: MI vs CSK Final Highlights</div>
+            <div class="video-card-meta"><i class="ti ti-clock" aria-hidden="true"></i> 8:21 · 1h ago · 124K views</div>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb"><i class="ti ti-video" aria-hidden="true"></i><div class="play-btn"><i class="ti ti-player-play" aria-hidden="true"></i></div></div>
+          <div class="video-card-body">
+            <div class="video-card-title">Monsoon Watch: Kerala Flood Alert 2026</div>
+            <div class="video-card-meta"><i class="ti ti-clock" aria-hidden="true"></i> 5:47 · 3h ago · 44K views</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OPINION -->
+      <div class="sec-head">
+        <div class="sec-title"><i class="ti ti-pencil" aria-hidden="true"></i> Opinion & Editorial</div>
+        <a href="#" class="sec-more">All Opinion <i class="ti ti-arrow-right" style="font-size:11px" aria-hidden="true"></i></a>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:12px;margin-bottom:24px">
+        <div class="opinion-card">
+          <div class="author-avatar">RK</div>
+          <div>
+            <div class="card-title" style="font-size:14px">Is Kerala's left government truly delivering on development promises?</div>
+            <div class="opinion-meta">By Rajan Krishnan · Senior Political Analyst · <span class="text-red">12 min read</span></div>
+          </div>
+        </div>
+        <div class="opinion-card">
+          <div class="author-avatar">SM</div>
+          <div>
+            <div class="card-title" style="font-size:14px">The silent revolution in Kerala's startup ecosystem</div>
+            <div class="opinion-meta">By Suja Menon · Business Correspondent · <span class="text-red">8 min read</span></div>
+          </div>
+        </div>
+        <div class="opinion-card" style="border:none;padding-bottom:0">
+          <div class="author-avatar">AP</div>
+          <div>
+            <div class="card-title" style="font-size:14px">Why India's education system needs a radical reimagining now</div>
+            <div class="opinion-meta">By Dr. Anand Pillai · Education Expert · <span class="text-red">15 min read</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAGS -->
+      <div class="mb-4">
+        <div class="sec-head"><div class="sec-title"><i class="ti ti-tags" aria-hidden="true"></i> Trending Tags</div></div>
+        <div>
+          <span class="tag">#KeralaFlood</span><span class="tag">#Budget2026</span><span class="tag">#IPLFinal</span><span class="tag">#ISROGaganyaan</span>
+          <span class="tag">#AIindia</span><span class="tag">#KeralaElection</span><span class="tag">#MonsoonAlert</span><span class="tag">#Modi</span>
+          <span class="tag">#Cryptocurrency</span><span class="tag">#CovidVariant</span><span class="tag">#EVRevolution</span><span class="tag">#MollyWood</span>
+        </div>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="newsletter">
+        <h3>Stay Ahead of the News</h3>
+        <p>Get morning briefing and breaking news straight to your inbox</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email address">
+          <button>Subscribe Free</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <!-- WEATHER -->
+      <div class="widget">
+        <div class="widget-head"><i class="ti ti-cloud" aria-hidden="true"></i> Weather — Kozhikode</div>
+        <div class="weather-widget">
+          <div>
+            <div class="weather-city">Kozhikode, Kerala</div>
+            <div class="weather-temp">29°C</div>
+            <div class="weather-desc">Heavy rain · Humidity 94%</div>
+            <div style="font-size:11px;color:var(--muted);margin-top:4px">Wind: 22 km/h · Visibility: 4 km</div>
+          </div>
+          <div class="weather-icon">🌧</div>
+        </div>
+      </div>
+
+      <!-- TRENDING -->
+      <div class="widget">
+        <div class="widget-head"><i class="ti ti-trending-up" aria-hidden="true"></i> Most Read Today</div>
+        <div class="widget-body">
+          <div class="trending-item">
+            <div class="trend-num">1</div>
+            <div><div class="trend-title" onclick="showDetail('Kohli hits 52nd Test century against Australia','Sports','Sports Desk')">Kohli hits 52nd Test century in historic Nagpur match</div><div class="trend-cat">Sports · 580K views</div></div>
+          </div>
+          <div class="trending-item">
+            <div class="trend-num">2</div>
+            <div><div class="trend-title">Supreme Court order on electoral bonds stuns political parties</div><div class="trend-cat">Politics · 312K views</div></div>
+          </div>
+          <div class="trending-item">
+            <div class="trend-num">3</div>
+            <div><div class="trend-title">ISRO–SpaceX lunar mission partnership announced</div><div class="trend-cat">Technology · 289K views</div></div>
+          </div>
+          <div class="trending-item">
+            <div class="trend-num">4</div>
+            <div><div class="trend-title">Kerala red alert: 3 districts on high flood watch</div><div class="trend-cat">Kerala · 201K views</div></div>
+          </div>
+          <div class="trending-item">
+            <div class="trend-num">5</div>
+            <div><div class="trend-title">India GDP hits 8.7% growth — record in 12 years</div><div class="trend-cat">Business · 177K views</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AD -->
+      <div class="ad-slot"><i class="ti ti-ad-2" aria-hidden="true"></i> Advertisement 300×250</div>
+
+      <!-- POPULAR -->
+      <div class="widget">
+        <div class="widget-head"><i class="ti ti-flame" aria-hidden="true"></i> Popular This Week</div>
+        <div class="widget-body" style="padding:0">
+          <div class="news-list">
+            <div class="news-list-item">
+              <div class="list-img"><i class="ti ti-vaccine" aria-hidden="true"></i></div>
+              <div class="list-content"><div class="card-title">New dengue variant detected in 4 Kerala districts</div><div class="card-meta"><span>Health · 98K views</span></div></div>
+            </div>
+            <div class="news-list-item">
+              <div class="list-img"><i class="ti ti-car" aria-hidden="true"></i></div>
+              <div class="list-content"><div class="card-title">Tata Nexon EV 2026: Price, specs and availability</div><div class="card-meta"><span>Automobile · 74K views</span></div></div>
+            </div>
+            <div class="news-list-item">
+              <div class="list-img"><i class="ti ti-trophy" aria-hidden="true"></i></div>
+              <div class="list-content"><div class="card-title">Kerala wins National Education Excellence Award</div><div class="card-meta"><span>Education · 62K views</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="widget">
+        <div class="widget-head"><i class="ti ti-link" aria-hidden="true"></i> Quick Links</div>
+        <div class="widget-body" style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+          <a href="#" style="background:var(--surface3);padding:8px;text-align:center;border-radius:4px;font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--border)"><i class="ti ti-file-text" aria-hidden="true"></i><br>E-Paper</a>
+          <a href="#" style="background:var(--surface3);padding:8px;text-align:center;border-radius:4px;font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--border)"><i class="ti ti-radio" aria-hidden="true"></i><br>Radio</a>
+          <a href="#" style="background:var(--surface3);padding:8px;text-align:center;border-radius:4px;font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--border)"><i class="ti ti-live-view" aria-hidden="true"></i><br>Live TV</a>
+          <a href="#" onclick="showAdmin()" style="background:var(--red-light);padding:8px;text-align:center;border-radius:4px;font-size:12px;color:var(--red);text-decoration:none;border:1px solid var(--red);font-weight:700"><i class="ti ti-settings" aria-hidden="true"></i><br>Admin</a>
+        </div>
+      </div>
+
+      <!-- AD -->
+      <div class="ad-slot" style="height:250px;flex-direction:column"><i class="ti ti-ad-2" style="font-size:24px" aria-hidden="true"></i><span>Advertisement 300×250</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="site-logo"><div class="logo-main">Kerala Vartha</div></div>
+      <p>Kerala's most trusted digital news portal. Committed to unbiased, fast, and factual journalism since 2010.</p>
+      <div class="social-links">
+        <div class="social-btn"><i class="ti ti-brand-facebook" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-twitter" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-instagram" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-youtube" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-telegram" aria-hidden="true"></i></div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <a href="#">Kerala News</a><a href="#">National</a><a href="#">World</a><a href="#">Politics</a>
+      <a href="#">Business</a><a href="#">Technology</a><a href="#">Sports</a><a href="#">Entertainment</a>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <a href="#">Health</a><a href="#">Education</a><a href="#">Science</a><a href="#">Environment</a>
+      <a href="#">Travel</a><a href="#">Lifestyle</a><a href="#">Automobile</a><a href="#">Opinion</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a><a href="#">Contact</a><a href="#">Careers</a><a href="#">Advertise</a>
+      <a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Cookie Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Kerala Vartha Digital Media Pvt. Ltd. All rights reserved. Registered with RNI. | Kozhikode, Kerala, India</div>
+</footer>
+
+<!-- ========== NEWS DETAIL PAGE ========== -->
+<div class="news-detail" id="newsDetail">
+  <div class="detail-inner">
+    <button onclick="closeDetail()" style="background:none;border:none;color:var(--red);font-size:13px;font-weight:700;cursor:pointer;margin-bottom:12px;display:flex;align-items:center;gap:5px">
+      <i class="ti ti-arrow-left" aria-hidden="true"></i> Back to News
+    </button>
+    <div class="card-cat" style="font-size:12px;margin-bottom:6px" id="detailCat"></div>
+    <div class="detail-title" id="detailTitle"></div>
+    <div class="detail-byline">
+      <div class="detail-author">
+        <div class="author-thumb" id="detailAvatar"></div>
+        <div><div style="font-size:13px;font-weight:700;color:var(--ink)" id="detailAuthor"></div><div style="font-size:11px;color:var(--muted)">Staff Reporter · Kerala Vartha</div></div>
+      </div>
+      <span style="font-size:12px;color:var(--muted)"><i class="ti ti-clock" aria-hidden="true"></i> June 25, 2026 · 2:45 PM</span>
+      <span style="font-size:12px;color:var(--muted)"><i class="ti ti-eye" aria-hidden="true"></i> <span id="detailViews">24,891</span> views</span>
+      <span style="font-size:12px;color:var(--muted)"><i class="ti ti-clock" aria-hidden="true"></i> 4 min read</span>
+      <button class="bookmark-btn" id="bookmarkBtn" onclick="toggleBookmark()"><i class="ti ti-bookmark" aria-hidden="true"></i> Save</button>
+    </div>
+    <div class="detail-header-img"><i class="ti ti-news" style="font-size:64px" aria-hidden="true"></i></div>
+    <div class="reactions">
+      <button class="react-btn" id="likeBtn" onclick="toggleLike()"><i class="ti ti-heart" aria-hidden="true"></i> <span id="likeCount">1,284</span> Likes</button>
+      <button class="react-btn"><i class="ti ti-message" aria-hidden="true"></i> 47 Comments</button>
+      <button class="react-btn"><i class="ti ti-share" aria-hidden="true"></i> Share</button>
+    </div>
+    <div class="detail-content" id="detailContent">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      <blockquote>"This is a landmark moment for the state. We are committed to transparent governance and delivering results on the ground." — Chief Minister</blockquote>
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+    </div>
+    <div class="share-row">
+      <span style="font-size:12px;font-weight:700;color:var(--ink)">Share:</span>
+      <button class="share-btn wa"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp</button>
+      <button class="share-btn fb"><i class="ti ti-brand-facebook" aria-hidden="true"></i> Facebook</button>
+      <button class="share-btn tw"><i class="ti ti-brand-twitter" aria-hidden="true"></i> Twitter</button>
+      <button class="share-btn lk"><i class="ti ti-brand-linkedin" aria-hidden="true"></i> LinkedIn</button>
+    </div>
+    <div style="margin-bottom:24px">
+      <div style="font-size:13px;font-weight:700;color:var(--ink);margin-bottom:10px">Tags:</div>
+      <span class="tag">#Kerala</span><span class="tag">#News</span><span class="tag">#Breaking</span><span class="tag">#2026</span>
+    </div>
+    <!-- COMMENTS -->
+    <div class="comment-box">
+      <div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:12px"><i class="ti ti-message" aria-hidden="true"></i> Comments (47)</div>
+      <div style="display:flex;gap:8px;margin-bottom:14px">
+        <div class="author-thumb" style="width:32px;height:32px;font-size:12px">U</div>
+        <input type="text" placeholder="Write a comment…" class="form-input" style="flex:1">
+        <button class="btn btn-red" style="font-size:12px">Post</button>
+      </div>
+      <div class="comment-item">
+        <div class="comment-author">Rahul Nair <span style="font-weight:400;color:var(--muted)">· 15 min ago</span></div>
+        <div class="comment-text">Excellent reporting. This is exactly the kind of in-depth coverage Kerala needs.</div>
+      </div>
+      <div class="comment-item">
+        <div class="comment-author">Smitha Raj <span style="font-weight:400;color:var(--muted)">· 42 min ago</span></div>
+        <div class="comment-text">Thank you Kerala Vartha for being the voice of the common people.</div>
+      </div>
+      <div class="comment-item" style="border:none">
+        <div class="comment-author">Deepak K <span style="font-weight:400;color:var(--muted)">· 1h ago</span></div>
+        <div class="comment-text">Shared this with my WhatsApp groups. Everyone should read this.</div>
+      </div>
+    </div>
+    <div style="margin-top:24px">
+      <div class="sec-head"><div class="sec-title">Related News</div></div>
+      <div class="news-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="news-card"><div class="card-img-placeholder" style="height:120px"><i class="ti ti-news" aria-hidden="true"></i></div><div class="card-body"><div class="card-cat">Related</div><div class="card-title">Another important story from Kerala you should read</div></div></div>
+        <div class="news-card"><div class="card-img-placeholder" style="height:120px"><i class="ti ti-news" aria-hidden="true"></i></div><div class="card-body"><div class="card-cat">Related</div><div class="card-title">Follow-up coverage on the same developing situation</div></div></div>
+        <div class="news-card"><div class="card-img-placeholder" style="height:120px"><i class="ti ti-news" aria-hidden="true"></i></div><div class="card-body"><div class="card-cat">Related</div><div class="card-title">Background and context that helps understand this news</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== ADMIN PANEL ========== -->
+<div class="admin-overlay" id="adminOverlay">
+  <!-- LOGIN -->
+  <div class="admin-login" id="adminLogin" style="display:flex;width:100%">
+    <div class="login-card">
+      <div class="login-logo">Kerala Vartha</div>
+      <div class="login-sub">Admin Control Panel · Secure Login</div>
+      <div class="form-group"><label class="form-label">Username</label><input type="text" class="form-input" value="admin" placeholder="Enter username"></div>
+      <div class="form-group"><label class="form-label">Password</label><input type="password" class="form-input" value="••••••••" placeholder="Enter password"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+        <label style="font-size:12px;display:flex;align-items:center;gap:5px;cursor:pointer"><input type="checkbox" checked> Remember me</label>
+        <a href="#" style="font-size:12px;color:var(--red)">Forgot password?</a>
+      </div>
+      <button class="btn btn-red" style="width:100%;justify-content:center;padding:10px" onclick="showAdminDashboard()"><i class="ti ti-login" aria-hidden="true"></i> Sign In to Admin</button>
+      <button onclick="closeAdmin()" style="width:100%;margin-top:10px;background:none;border:1px solid var(--border2);border-radius:4px;padding:8px;font-size:13px;cursor:pointer;color:var(--muted)">← Back to Portal</button>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="admin-panel" id="adminDashboard" style="display:none">
+    <div class="admin-sidebar">
+      <div class="admin-logo"><i class="ti ti-news" aria-hidden="true"></i> KV Admin</div>
+      <div class="admin-nav">
+        <div class="admin-nav-group">Main</div>
+        <a class="admin-nav-item active" onclick="switchAdminTab('dashboard',this)"><i class="ti ti-dashboard" aria-hidden="true"></i> Dashboard</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('addnews',this)"><i class="ti ti-pencil-plus" aria-hidden="true"></i> Add Article</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('allnews',this)"><i class="ti ti-list" aria-hidden="true"></i> All Articles</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('breaking',this)"><i class="ti ti-flame" aria-hidden="true"></i> Breaking News</a>
+        <div class="admin-nav-group">Manage</div>
+        <a class="admin-nav-item" onclick="switchAdminTab('categories',this)"><i class="ti ti-folder" aria-hidden="true"></i> Categories</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('reporters',this)"><i class="ti ti-users" aria-hidden="true"></i> Reporters</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('comments',this)"><i class="ti ti-message" aria-hidden="true"></i> Comments</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('ads',this)"><i class="ti ti-ad-2" aria-hidden="true"></i> Advertisements</a>
+        <div class="admin-nav-group">Analytics</div>
+        <a class="admin-nav-item" onclick="switchAdminTab('analytics',this)"><i class="ti ti-chart-bar" aria-hidden="true"></i> Analytics</a>
+        <a class="admin-nav-item" onclick="switchAdminTab('seo',this)"><i class="ti ti-search" aria-hidden="true"></i> SEO Settings</a>
+        <div class="admin-nav-group">System</div>
+        <a class="admin-nav-item" onclick="switchAdminTab('settings',this)"><i class="ti ti-settings" aria-hidden="true"></i> Settings</a>
+        <a class="admin-nav-item" onclick="closeAdmin()" style="margin-top:auto"><i class="ti ti-external-link" aria-hidden="true"></i> View Portal</a>
+        <a class="admin-nav-item" style="color:#e57373" onclick="showAdminLogin()"><i class="ti ti-logout" aria-hidden="true"></i> Logout</a>
+      </div>
+    </div>
+    <div class="admin-main">
+      <div class="admin-topbar">
+        <div class="admin-title" id="adminPageTitle">Dashboard</div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <button onclick="switchAdminTab('addnews',null)" class="btn btn-red" style="font-size:12px"><i class="ti ti-plus" aria-hidden="true"></i> New Article</button>
+          <button class="btn-icon"><i class="ti ti-bell" aria-hidden="true"></i></button>
+          <div style="display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink)">
+            <div style="width:30px;height:30px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700">A</div>
+            Admin
+          </div>
+        </div>
+      </div>
+      <div class="admin-content">
+
+        <!-- DASHBOARD TAB -->
+        <div id="tab-dashboard" class="admin-tab-panel active">
+          <div class="stats-grid">
+            <div class="stat-card red"><div class="stat-label">Total Articles</div><div class="stat-value">8,247</div><div class="stat-change up"><i class="ti ti-trending-up" aria-hidden="true"></i> +124 this week</div></div>
+            <div class="stat-card blue"><div class="stat-label">Total Views (Month)</div><div class="stat-value">4.2M</div><div class="stat-change up"><i class="ti ti-trending-up" aria-hidden="true"></i> +18.3%</div></div>
+            <div class="stat-card green"><div class="stat-label">Active Reporters</div><div class="stat-value">47</div><div class="stat-change up"><i class="ti ti-trending-up" aria-hidden="true"></i> +3 new</div></div>
+            <div class="stat-card gold"><div class="stat-label">Pending Approval</div><div class="stat-value">12</div><div class="stat-change down"><i class="ti ti-alert-circle" aria-hidden="true"></i> Needs review</div></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:16px">
+              <div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:12px">Views This Week</div>
+              <div style="display:flex;align-items:flex-end;gap:6px;height:80px">
+                <div style="flex:1;background:var(--red);border-radius:2px 2px 0 0;height:40%"></div>
+                <div style="flex:1;background:var(--red);border-radius:2px 2px 0 0;height:60%"></div>
+                <div style="flex:1;background:var(--red);border-radius:2px 2px 0 0;height:45%"></div>
+                <div style="flex:1;background:var(--red);border-radius:2px 2px 0 0;height:80%"></div>
+                <div style="flex:1;background:var(--red);border-radius:2px 2px 0 0;height:55%"></div>
+                <div style="flex:1;background:var(--red);border-radius:2px 2px 0 0;height:90%"></div>
+                <div style="flex:1;background:var(--red);opacity:.4;border-radius:2px 2px 0 0;height:30%"></div>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:4px">
+                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Today</span>
+              </div>
+            </div>
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:16px">
+              <div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:12px">Category Breakdown</div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:2px"><span>Kerala News</span><span style="font-weight:700">34%</span></div><div class="progress-bar"><div class="progress-fill" style="width:34%"></div></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:2px"><span>Sports</span><span style="font-weight:700">22%</span></div><div class="progress-bar"><div class="progress-fill" style="width:22%"></div></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:2px"><span>Business</span><span style="font-weight:700">18%</span></div><div class="progress-bar"><div class="progress-fill" style="width:18%"></div></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:2px"><span>Technology</span><span style="font-weight:700">14%</span></div><div class="progress-bar"><div class="progress-fill" style="width:14%"></div></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:2px"><span>Other</span><span style="font-weight:700">12%</span></div><div class="progress-bar"><div class="progress-fill" style="width:12%"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:10px">Recent Submissions — Pending Approval</div>
+          <table class="admin-table">
+            <thead><tr><th>Title</th><th>Reporter</th><th>Category</th><th>Submitted</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td style="max-width:220px;font-weight:600">New toll plaza causes traffic chaos on NH-66</td><td>Arun Menon</td><td>Kerala</td><td>10 min ago</td><td><span class="badge badge-yellow">Pending</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-red" style="font-size:11px;padding:4px 10px"><i class="ti ti-check" aria-hidden="true"></i> Approve</button><button class="btn btn-outline" style="font-size:11px;padding:4px 10px">Edit</button></div></td></tr>
+              <tr><td style="max-width:220px;font-weight:600">Kozhikode beach festival dates announced for July 2026</td><td>Meena Raj</td><td>Travel</td><td>35 min ago</td><td><span class="badge badge-yellow">Pending</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-red" style="font-size:11px;padding:4px 10px"><i class="ti ti-check" aria-hidden="true"></i> Approve</button><button class="btn btn-outline" style="font-size:11px;padding:4px 10px">Edit</button></div></td></tr>
+              <tr><td style="max-width:220px;font-weight:600">New species of frog discovered in Wayanad forests</td><td>Priya Nair</td><td>Science</td><td>1h ago</td><td><span class="badge badge-green">Approved</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:4px 10px">View</button><button class="btn btn-outline" style="font-size:11px;padding:4px 10px;color:var(--red);border-color:var(--red)">Delete</button></div></td></tr>
+              <tr><td style="max-width:220px;font-weight:600">IT firm lays off 200 employees at Infopark Kochi</td><td>Suja Menon</td><td>Business</td><td>2h ago</td><td><span class="badge badge-red">Rejected</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:4px 10px">Revise</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ADD ARTICLE TAB -->
+        <div id="tab-addnews" class="admin-tab-panel">
+          <div class="admin-tabs">
+            <button class="admin-tab active" onclick="switchArticleTab('content',this)">Content</button>
+            <button class="admin-tab" onclick="switchArticleTab('media',this)">Media</button>
+            <button class="admin-tab" onclick="switchArticleTab('seo2',this)">SEO</button>
+            <button class="admin-tab" onclick="switchArticleTab('schedule',this)">Schedule</button>
+          </div>
+          <div id="artab-content" class="admin-tab-panel active">
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Article Title *</label><input type="text" class="form-input" placeholder="Enter compelling headline…"></div>
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Sub Headline</label><input type="text" class="form-input" placeholder="Supporting headline…"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Category *</label><select class="form-select"><option>Select category</option><option>Kerala News</option><option>National</option><option>World</option><option>Politics</option><option>Business</option><option>Technology</option><option>Sports</option><option>Entertainment</option><option>Health</option><option>Crime</option><option>Education</option><option>Science</option></select></div>
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Sub-category</label><select class="form-select"><option>Select sub-category</option><option>Kozhikode</option><option>Thrissur</option><option>Kochi</option></select></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Reporter/Author *</label><select class="form-select"><option>Select reporter</option><option>Arun Menon</option><option>Priya Nair</option><option>Meena Raj</option><option>Suja Menon</option><option>Sports Desk</option></select></div>
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Tags (comma separated)</label><input type="text" class="form-input" placeholder="Kerala, Kozhikode, Budget2026…"></div>
+            </div>
+            <div class="form-group" style="margin-top:14px"><label class="form-label">Article Summary (for homepage display)</label><textarea class="form-textarea" rows="3" placeholder="Brief summary shown in news cards…"></textarea></div>
+            <div class="form-group"><label class="form-label">Full Article Content *</label>
+              <div class="rich-editor">
+                <div class="rich-toolbar">
+                  <button class="rich-btn" title="Bold"><b>B</b></button>
+                  <button class="rich-btn" title="Italic"><i>I</i></button>
+                  <button class="rich-btn" title="Underline"><u>U</u></button>
+                  <button class="rich-btn"><i class="ti ti-h-1" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-h-2" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-list" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-list-numbers" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-quote" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-link" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-photo" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-video" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-align-left" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-align-center" aria-hidden="true"></i></button>
+                  <button class="rich-btn"><i class="ti ti-align-right" aria-hidden="true"></i></button>
+                </div>
+                <div class="rich-content" contenteditable="true">Start writing your article here. The rich text editor supports formatting, images, and embedded videos…</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer"><input type="checkbox"> Breaking News</label>
+              <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer"><input type="checkbox"> Featured Story</label>
+              <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer"><input type="checkbox"> Hero Slider</label>
+              <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer"><input type="checkbox"> Trending</label>
+              <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer"><input type="checkbox"> Disable Comments</label>
+            </div>
+          </div>
+          <div id="artab-media" class="admin-tab-panel">
+            <div class="upload-zone" style="margin-bottom:14px">
+              <i class="ti ti-photo-up" aria-hidden="true"></i>
+              <div style="font-size:14px;font-weight:700;color:var(--ink)">Upload Featured Image</div>
+              <div style="font-size:12px;margin-top:4px">Drag & drop or click to select · Max 5MB · JPG, PNG, WEBP</div>
+            </div>
+            <div class="upload-zone">
+              <i class="ti ti-photos" aria-hidden="true"></i>
+              <div style="font-size:14px;font-weight:700;color:var(--ink)">Upload Gallery Images</div>
+              <div style="font-size:12px;margin-top:4px">Multiple images allowed · Will appear as image gallery in article</div>
+            </div>
+          </div>
+          <div id="artab-seo2" class="admin-tab-panel">
+            <div class="form-group"><label class="form-label">SEO Title</label><input type="text" class="form-input" placeholder="Optimized title for search engines…"><div style="font-size:11px;color:var(--muted);margin-top:4px">0/60 characters</div></div>
+            <div class="form-group"><label class="form-label">Meta Description</label><textarea class="form-textarea" rows="3" placeholder="Brief description for search results…"></textarea><div style="font-size:11px;color:var(--muted);margin-top:4px">0/160 characters</div></div>
+            <div class="form-group"><label class="form-label">Focus Keywords</label><input type="text" class="form-input" placeholder="primary keyword, secondary keyword…"></div>
+            <div class="form-group"><label class="form-label">SEO URL Slug</label><div style="display:flex;align-items:center;gap:0"><span style="background:var(--surface3);border:1px solid var(--border2);border-right:none;padding:8px 10px;font-size:12px;color:var(--muted);border-radius:4px 0 0 4px;white-space:nowrap">keralav.com/news/</span><input type="text" class="form-input" style="border-radius:0 4px 4px 0" placeholder="article-url-slug-here"></div></div>
+          </div>
+          <div id="artab-schedule" class="admin-tab-panel">
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Publish Date</label><input type="date" class="form-input" value="2026-06-25"></div>
+              <div class="form-group" style="margin-bottom:0"><label class="form-label">Publish Time</label><input type="time" class="form-input" value="14:00"></div>
+            </div>
+            <div class="form-group" style="margin-top:14px"><label class="form-label">Status</label><select class="form-select"><option>Draft</option><option>Scheduled</option><option selected>Publish Now</option><option>Pending Review</option></select></div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--border)">
+            <button class="btn btn-red"><i class="ti ti-send" aria-hidden="true"></i> Submit for Approval</button>
+            <button class="btn btn-outline"><i class="ti ti-device-floppy" aria-hidden="true"></i> Save Draft</button>
+            <button class="btn btn-outline"><i class="ti ti-eye" aria-hidden="true"></i> Preview</button>
+          </div>
+        </div>
+
+        <!-- ALL NEWS TAB -->
+        <div id="tab-allnews" class="admin-tab-panel">
+          <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap">
+            <input type="text" class="form-input" style="flex:1;max-width:280px" placeholder="Search articles…">
+            <select class="form-select" style="width:140px"><option>All Categories</option><option>Kerala</option><option>Sports</option><option>Business</option></select>
+            <select class="form-select" style="width:130px"><option>All Status</option><option>Published</option><option>Pending</option><option>Draft</option></select>
+            <button class="btn btn-outline" style="font-size:12px"><i class="ti ti-filter" aria-hidden="true"></i> Filter</button>
+          </div>
+          <table class="admin-table">
+            <thead><tr><th><input type="checkbox"></th><th>Title</th><th>Category</th><th>Author</th><th>Date</th><th>Views</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600;max-width:200px">CM announces ₹5000cr infra package</td><td>Kerala</td><td>Arun M.</td><td>Today 2:30 PM</td><td>48.2K</td><td><span class="badge badge-green">Live</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600;max-width:200px">India GDP at 8.7% — record growth</td><td>Business</td><td>Priya N.</td><td>Today 1:15 PM</td><td>28.7K</td><td><span class="badge badge-green">Live</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600;max-width:200px">IPL Final 2026: MI vs CSK preview</td><td>Sports</td><td>Sports Desk</td><td>Today 12:00 PM</td><td>1.2M</td><td><span class="badge badge-green">Live</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600;max-width:200px">ISRO–SpaceX lunar mission 2027</td><td>Technology</td><td>Priya S.</td><td>Today 10:30 AM</td><td>92.1K</td><td><span class="badge badge-green">Live</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600;max-width:200px">Beach festival dates July 2026</td><td>Travel</td><td>Meena R.</td><td>Yesterday</td><td>—</td><td><span class="badge badge-yellow">Scheduled</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600;max-width:200px">IT firm lays off 200 at Infopark</td><td>Business</td><td>Suja M.</td><td>Yesterday</td><td>—</td><td><span class="badge badge-gray">Draft</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+            </tbody>
+          </table>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:12px;color:var(--muted)">
+            <span>Showing 6 of 8,247 articles</span>
+            <div style="display:flex;gap:4px">
+              <button class="btn btn-outline" style="font-size:12px;padding:4px 10px">‹ Prev</button>
+              <button class="btn btn-red" style="font-size:12px;padding:4px 10px">1</button>
+              <button class="btn btn-outline" style="font-size:12px;padding:4px 10px">2</button>
+              <button class="btn btn-outline" style="font-size:12px;padding:4px 10px">Next ›</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BREAKING NEWS TAB -->
+        <div id="tab-breaking" class="admin-tab-panel">
+          <div style="background:var(--red-light);border:1px solid var(--red);border-radius:6px;padding:14px;margin-bottom:16px;display:flex;align-items:center;gap:10px">
+            <i class="ti ti-flame" style="font-size:20px;color:var(--red)" aria-hidden="true"></i>
+            <div><div style="font-size:13px;font-weight:700;color:var(--red)">Active Breaking News Ticker</div><div style="font-size:12px;color:var(--muted)">Showing 7 headlines in the live ticker</div></div>
+            <button class="btn btn-red" style="margin-left:auto;font-size:12px"><i class="ti ti-plus" aria-hidden="true"></i> Add Breaking</button>
+          </div>
+          <table class="admin-table">
+            <thead><tr><th>Headline</th><th>Added</th><th>Expires</th><th>Priority</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td>Supreme Court delivers landmark verdict on electoral bonds</td><td>2h ago</td><td>6h</td><td><span class="badge badge-red">High</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)">Remove</button></td></tr>
+              <tr><td>Kerala CM announces ₹5000cr investment package</td><td>3h ago</td><td>12h</td><td><span class="badge badge-yellow">Med</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)">Remove</button></td></tr>
+              <tr><td>IPL 2026 Final: MI vs CSK tonight at 7pm</td><td>4h ago</td><td>8h</td><td><span class="badge badge-blue">Sports</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)">Remove</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- REPORTERS TAB -->
+        <div id="tab-reporters" class="admin-tab-panel">
+          <div style="display:flex;justify-content:space-between;margin-bottom:14px">
+            <input class="form-input" style="width:240px" placeholder="Search reporters…">
+            <button class="btn btn-red" style="font-size:12px"><i class="ti ti-user-plus" aria-hidden="true"></i> Add Reporter</button>
+          </div>
+          <table class="admin-table">
+            <thead><tr><th>Name</th><th>Beat</th><th>Articles</th><th>This Month</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td><div style="display:flex;align-items:center;gap:8px"><div style="width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">AM</div>Arun Menon</div></td><td>Kerala / Politics</td><td>1,284</td><td>47</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px">Profile</button></td></tr>
+              <tr><td><div style="display:flex;align-items:center;gap:8px"><div style="width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">PN</div>Priya Nair</div></td><td>Business / Economy</td><td>892</td><td>38</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px">Profile</button></td></tr>
+              <tr><td><div style="display:flex;align-items:center;gap:8px"><div style="width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">MR</div>Meena Raj</div></td><td>Education / Health</td><td>634</td><td>29</td><td><span class="badge badge-green">Active</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px">Profile</button></td></tr>
+              <tr><td><div style="display:flex;align-items:center;gap:8px"><div style="width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">SM</div>Suja Menon</div></td><td>Technology</td><td>412</td><td>18</td><td><span class="badge badge-yellow">On Leave</span></td><td><button class="btn btn-outline" style="font-size:11px;padding:3px 8px">Profile</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- CATEGORIES TAB -->
+        <div id="tab-categories" class="admin-tab-panel">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:10px">Add New Category</div>
+              <div class="form-group"><label class="form-label">Category Name</label><input type="text" class="form-input" placeholder="e.g. Environment"></div>
+              <div class="form-group"><label class="form-label">Parent Category</label><select class="form-select"><option>None (Top-level)</option><option>Kerala News</option><option>Sports</option></select></div>
+              <div class="form-group"><label class="form-label">URL Slug</label><input type="text" class="form-input" placeholder="environment"></div>
+              <div class="form-group"><label class="form-label">Description</label><textarea class="form-textarea" rows="2"></textarea></div>
+              <button class="btn btn-red"><i class="ti ti-plus" aria-hidden="true"></i> Create Category</button>
+            </div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:10px">All Categories</div>
+              <table class="admin-table">
+                <thead><tr><th>Category</th><th>Articles</th><th>Actions</th></tr></thead>
+                <tbody>
+                  <tr><td>Kerala News</td><td>2,841</td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+                  <tr><td>Sports</td><td>1,820</td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+                  <tr><td>Business</td><td>1,490</td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+                  <tr><td>Technology</td><td>1,156</td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+                  <tr><td>Entertainment</td><td>944</td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px"><i class="ti ti-edit" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ANALYTICS TAB -->
+        <div id="tab-analytics" class="admin-tab-panel">
+          <div class="stats-grid">
+            <div class="stat-card red"><div class="stat-label">Pageviews Today</div><div class="stat-value">284K</div><div class="stat-change up"><i class="ti ti-trending-up" aria-hidden="true"></i> +34%</div></div>
+            <div class="stat-card blue"><div class="stat-label">Unique Visitors</div><div class="stat-value">91.4K</div><div class="stat-change up"><i class="ti ti-trending-up" aria-hidden="true"></i> +12%</div></div>
+            <div class="stat-card green"><div class="stat-label">Avg. Session Time</div><div class="stat-value">4:27</div><div class="stat-change up"><i class="ti ti-trending-up" aria-hidden="true"></i> +0:32</div></div>
+            <div class="stat-card gold"><div class="stat-label">Bounce Rate</div><div class="stat-value">38%</div><div class="stat-change down"><i class="ti ti-trending-down" aria-hidden="true"></i> -4%</div></div>
+          </div>
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:16px;margin-bottom:16px">
+            <div style="font-size:14px;font-weight:700;margin-bottom:12px">Traffic Sources</div>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Organic Search</span><span style="font-weight:700">42%</span></div><div class="progress-bar"><div class="progress-fill" style="width:42%;background:var(--green)"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Direct</span><span style="font-weight:700">28%</span></div><div class="progress-bar"><div class="progress-fill" style="width:28%;background:var(--accent)"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Social Media</span><span style="font-weight:700">18%</span></div><div class="progress-bar"><div class="progress-fill" style="width:18%;background:var(--gold)"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Referral</span><span style="font-weight:700">12%</span></div><div class="progress-bar"><div class="progress-fill" style="width:12%;background:var(--red)"></div></div></div>
+            </div>
+          </div>
+          <div style="font-size:14px;font-weight:700;margin-bottom:10px">Top Performing Articles (Today)</div>
+          <table class="admin-table">
+            <thead><tr><th>Article</th><th>Views</th><th>Shares</th><th>Comments</th><th>Avg. Time</th></tr></thead>
+            <tbody>
+              <tr><td>IPL Final 2026: MI vs CSK match preview</td><td>1.2M</td><td>48.2K</td><td>3,841</td><td>5:12</td></tr>
+              <tr><td>ISRO–SpaceX lunar mission announcement</td><td>92.1K</td><td>12.4K</td><td>812</td><td>6:44</td></tr>
+              <tr><td>India GDP 8.7% record growth Q1 2026</td><td>28.7K</td><td>8.1K</td><td>324</td><td>4:31</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- COMMENTS TAB -->
+        <div id="tab-comments" class="admin-tab-panel">
+          <div style="display:flex;gap:8px;margin-bottom:14px">
+            <button class="btn btn-red" style="font-size:12px">All (1,284)</button>
+            <button class="btn btn-outline" style="font-size:12px">Pending (47)</button>
+            <button class="btn btn-outline" style="font-size:12px">Spam (12)</button>
+            <button class="btn btn-outline" style="font-size:12px">Approved (1,225)</button>
+          </div>
+          <table class="admin-table">
+            <thead><tr><th>Comment</th><th>Author</th><th>Article</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td style="max-width:200px">Excellent reporting, very accurate!</td><td>Rahul Nair</td><td>CM Press Conference</td><td>15 min ago</td><td><span class="badge badge-green">Approved</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)">Spam</button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+              <tr><td style="max-width:200px">This is fake news, you should verify.</td><td>Anonymous</td><td>GDP Record</td><td>1h ago</td><td><span class="badge badge-yellow">Pending</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-red" style="font-size:11px;padding:3px 8px"><i class="ti ti-check" aria-hidden="true"></i></button><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)">Spam</button></div></td></tr>
+              <tr><td style="max-width:200px">Great coverage as always Kerala Vartha!</td><td>Smitha Raj</td><td>IPL Final Preview</td><td>2h ago</td><td><span class="badge badge-green">Approved</span></td><td><div style="display:flex;gap:4px"><button class="btn btn-outline" style="font-size:11px;padding:3px 8px;color:var(--red)"><i class="ti ti-trash" aria-hidden="true"></i></button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ADS TAB -->
+        <div id="tab-ads" class="admin-tab-panel">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:16px">
+              <div style="font-size:14px;font-weight:700;margin-bottom:12px">Add New Ad Slot</div>
+              <div class="form-group"><label class="form-label">Ad Name</label><input type="text" class="form-input" placeholder="e.g. Header Leaderboard"></div>
+              <div class="form-group"><label class="form-label">Position</label><select class="form-select"><option>Header (728×90)</option><option>Sidebar Top (300×250)</option><option>Sidebar Bottom (300×250)</option><option>In-article</option><option>Footer</option></select></div>
+              <div class="form-group"><label class="form-label">Ad Code / Script</label><textarea class="form-textarea" placeholder="Paste Google AdSense or custom ad code…"></textarea></div>
+              <div class="form-row">
+                <div class="form-group" style="margin-bottom:0"><label class="form-label">Start Date</label><input type="date" class="form-input"></div>
+                <div class="form-group" style="margin-bottom:0"><label class="form-label">End Date</label><input type="date" class="form-input"></div>
+              </div>
+              <button class="btn btn-red" style="margin-top:14px"><i class="ti ti-plus" aria-hidden="true"></i> Create Ad</button>
+            </div>
+            <div>
+              <div style="font-size:14px;font-weight:700;margin-bottom:10px">Active Ads</div>
+              <table class="admin-table">
+                <thead><tr><th>Ad Name</th><th>Position</th><th>Clicks</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td>Header Banner</td><td>728×90</td><td>12.4K</td><td><span class="badge badge-green">Active</span></td></tr>
+                  <tr><td>Sidebar Ad 1</td><td>300×250</td><td>8.7K</td><td><span class="badge badge-green">Active</span></td></tr>
+                  <tr><td>Footer Ad</td><td>300×250</td><td>3.2K</td><td><span class="badge badge-yellow">Paused</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- SEO TAB -->
+        <div id="tab-seo" class="admin-tab-panel">
+          <div class="form-group"><label class="form-label">Site Title</label><input type="text" class="form-input" value="Kerala Vartha — Latest Kerala News, Breaking News, India News"></div>
+          <div class="form-group"><label class="form-label">Site Meta Description</label><textarea class="form-textarea" rows="3">Kerala Vartha is Kerala's most trusted news portal covering breaking news, politics, sports, business, entertainment and more.</textarea></div>
+          <div class="form-group"><label class="form-label">Site Keywords</label><input type="text" class="form-input" value="Kerala news, Malayalam news, breaking news, India news, Kozhikode news"></div>
+          <div class="form-group"><label class="form-label">Google Analytics ID</label><input type="text" class="form-input" placeholder="G-XXXXXXXXXX"></div>
+          <div class="form-group"><label class="form-label">Google Search Console Verification</label><input type="text" class="form-input" placeholder="Paste meta tag content value"></div>
+          <div style="display:flex;gap:8px"><button class="btn btn-red"><i class="ti ti-device-floppy" aria-hidden="true"></i> Save SEO Settings</button><button class="btn btn-outline">Generate Sitemap</button></div>
+        </div>
+
+        <!-- SETTINGS TAB -->
+        <div id="tab-settings" class="admin-tab-panel">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:16px">
+              <div style="font-size:14px;font-weight:700;margin-bottom:12px"><i class="ti ti-building-newspaper" aria-hidden="true"></i> Portal Settings</div>
+              <div class="form-group"><label class="form-label">Site Name</label><input class="form-input" value="Kerala Vartha"></div>
+              <div class="form-group"><label class="form-label">Tagline</label><input class="form-input" value="Your Trusted News Source"></div>
+              <div class="form-group"><label class="form-label">Contact Email</label><input class="form-input" value="editor@keralav.com"></div>
+              <div class="form-group"><label class="form-label">Default Language</label><select class="form-select"><option selected>English</option><option>Malayalam</option><option>Hindi</option></select></div>
+              <button class="btn btn-red" style="font-size:12px"><i class="ti ti-device-floppy" aria-hidden="true"></i> Save</button>
+            </div>
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:16px">
+              <div style="font-size:14px;font-weight:700;margin-bottom:12px"><i class="ti ti-toggle-right" aria-hidden="true"></i> Features Toggle</div>
+              <div style="display:flex;flex-direction:column;gap:12px">
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Breaking news ticker <input type="checkbox" checked></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Hero slider <input type="checkbox" checked></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Comments enabled <input type="checkbox" checked></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">User registration <input type="checkbox" checked></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Newsletter subscription <input type="checkbox" checked></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Push notifications <input type="checkbox"></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Dark mode option <input type="checkbox" checked></label>
+                <label style="display:flex;justify-content:space-between;align-items:center;font-size:13px;cursor:pointer">Advertisement system <input type="checkbox" checked></label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.hero-slide');
+const dots = document.querySelectorAll('.hero-dot');
+
+function goSlide(n){
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = (n + slides.length) % slides.length;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+function moveSlide(d){goSlide(currentSlide + d)}
+setInterval(()=>moveSlide(1), 5000);
+
+function toggleDark(){
+  const d = document.documentElement;
+  d.setAttribute('data-theme', d.getAttribute('data-theme') === 'dark' ? '' : 'dark');
+}
+
+function showDetail(title, cat, author){
+  const d = document.getElementById('newsDetail');
+  document.getElementById('detailTitle').textContent = title;
+  document.getElementById('detailCat').textContent = cat;
+  document.getElementById('detailAuthor').textContent = author;
+  const initials = author.split(' ').map(w=>w[0]).join('').slice(0,2);
+  document.getElementById('detailAvatar').textContent = initials;
+  document.getElementById('detailViews').textContent = Math.floor(Math.random()*80000+5000).toLocaleString();
+  d.classList.add('open');
+  d.scrollTop = 0;
+}
+function closeDetail(){document.getElementById('newsDetail').classList.remove('open')}
+
+function showAdmin(){
+  document.getElementById('adminOverlay').classList.add('open');
+  document.getElementById('adminLogin').style.display = 'flex';
+  document.getElementById('adminDashboard').style.display = 'none';
+}
+function closeAdmin(){
+  document.getElementById('adminOverlay').classList.remove('open');
+}
+function showAdminLogin(){
+  document.getElementById('adminLogin').style.display = 'flex';
+  document.getElementById('adminDashboard').style.display = 'none';
+}
+function showAdminDashboard(){
+  document.getElementById('adminLogin').style.display = 'none';
+  document.getElementById('adminDashboard').style.display = 'flex';
+}
+
+function switchAdminTab(tab, el){
+  document.querySelectorAll('[id^="tab-"]').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.admin-nav-item').forEach(i=>i.classList.remove('active'));
+  const panel = document.getElementById('tab-'+tab);
+  if(panel) panel.classList.add('active');
+  if(el) el.classList.add('active');
+  const titles = {dashboard:'Dashboard',addnews:'Add New Article',allnews:'All Articles',breaking:'Breaking News Management',categories:'Manage Categories',reporters:'Manage Reporters',comments:'Manage Comments',ads:'Advertisement Management',analytics:'Analytics',seo:'SEO Settings',settings:'Settings'};
+  document.getElementById('adminPageTitle').textContent = titles[tab] || tab;
+}
+
+function switchArticleTab(tab, el){
+  document.querySelectorAll('[id^="artab-"]').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.admin-tab').forEach(t=>t.classList.remove('active'));
+  const panel = document.getElementById('artab-'+tab);
+  if(panel) panel.classList.add('active');
+  if(el) el.classList.add('active');
+}
+
+function filterCat(btn){
+  document.querySelectorAll('.cat-tab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+let liked = false;
+function toggleLike(){
+  liked = !liked;
+  const btn = document.getElementById('likeBtn');
+  const count = document.getElementById('likeCount');
+  btn.classList.toggle('liked', liked);
+  const base = 1284;
+  count.textContent = (liked ? base+1 : base).toLocaleString();
+}
+
+let bookmarked = false;
+function toggleBookmark(){
+  bookmarked = !bookmarked;
+  const btn = document.getElementById('bookmarkBtn');
+  btn.classList.toggle('saved', bookmarked);
+  btn.innerHTML = bookmarked ? '<i class="ti ti-bookmark-filled"></i> Saved' : '<i class="ti ti-bookmark"></i> Save';
+}
+
+function showPage(p){
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  event.currentTarget.classList.add('active');
+}
+</script>
+</body>
+</html>
+
+
